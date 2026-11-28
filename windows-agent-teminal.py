@@ -58,7 +58,7 @@ CONTAINER = (
 ).strip()
 
 def load_existing_env():
-    env_file = r"C:\pi-node-windows-agent-fixed\pi-node-windows-agent\.env"
+    env_file = r"C:\YOUR DIR OF HeLPer\.env"
     if os.path.isfile(env_file):
         with open(env_file, "r", encoding="utf-8-sig") as handle:
             for raw_line in handle:
