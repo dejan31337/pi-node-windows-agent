@@ -1,0 +1,1 @@
+import getpass; from pathlib import Path; token=getpass.getpass("Enter your SoloHost NODE_STATUS_TOKEN: ").strip(); token or (_ for _ in ()).throw(SystemExit("Token cannot be empty")); Path(".env").write_text("NODE_STATUS_TOKEN="+token+"\nAGENT_HOST=0.0.0.0\nAGENT_PORT=18765\nPI_NODE_CONTAINER=testnet2\n", encoding="utf-8"); print("Configuration saved successfully.")
